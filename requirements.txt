@@ -1,0 +1,5 @@
+
+flask
+requests
+python-dotenv
+# Add other Hermes core dependencies here
